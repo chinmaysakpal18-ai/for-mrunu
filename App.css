@@ -1,0 +1,160 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap');
+
+* {
+  box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+      font-family: 'Poppins', sans-serif;
+        background: #10091d;
+        }
+
+         .welcome {
+             min-height: 100vh;
+               display: flex;
+                 flex-direction: column;
+                   align-items: center;
+                     justify-content: center;
+                       text-align: center;
+                         padding: 24px;
+                           box-sizing: border-box;
+                             position: relative;
+                               background:
+                                   radial-gradient(circle at 50% 42%, #542477 0%, transparent 48%),
+                                       linear-gradient(145deg, #160C20, #32104F, #21132F);
+                                         color: #F0DDFB;
+                                           font-family: Georgia, serif;
+                                           }
+         
+      
+
+                                    .stars {
+                                      color: #e3c5ff;
+                                        font-size: 24px;
+                                          letter-spacing: 7px;
+                                            margin-bottom: 28px;
+                                              animation: twinkle 3s infinite alternate;
+                                              }
+
+                                              .flower {
+                                                font-size: 75px;
+                                                  margin-bottom: 18px;
+                                                    filter: drop-shadow(0 0 20px #c99aff);
+                                                      animation: float 3s ease-in-out infinite;
+                                                      }
+
+                                                      .eyebrow {
+                                                        font-size: 11px;
+                                                          letter-spacing: 4px;
+                                                            color: #d8b8f5;
+                                                              margin-bottom: 10px;
+                                                              }
+
+                                                              h1 {
+                                                                font-family: 'Cormorant Garamond', serif;
+                                                                  font-size: clamp(48px, 12vw, 68px);
+                                                                    font-weight: 500;
+                                                                      color: #f3ddff;
+                                                                        margin: 8px 0 20px;
+                                                                          text-shadow: 0 0 25px #bd83ed;
+                                                                          }
+
+                                                                          .message {
+                                                                            font-size: 16px;
+                                                                              line-height: 1.9;
+                                                                                color: #e6d8f2;
+                                                                                  font-weight: 300;
+                                                                                  }
+
+                                                                                  .submessage {
+                                                                                    color: #c9a6eb;
+                                                                                      font-size: 14px;
+                                                                                        margin: 15px 0 30px;
+                                                                                        }
+
+                                                                                        button {
+                                                                                          background: linear-gradient(135deg, #c49bea, #8d61b9);
+                                                                                            color: white;
+                                                                                              border: 1px solid #e2c5ff;
+                                                                                                border-radius: 35px;
+                                                                                                  padding: 15px 25px;
+                                                                                                    font-family: 'Poppins', sans-serif;
+                                                                                                      font-size: 14px;
+                                                                                                        box-shadow: 0 0 25px #a66cce77;
+                                                                                                          cursor: pointer;
+                                                                                                          }
+
+                                                                                                          .footer {
+                                                                                                            margin-top: 35px;
+                                                                                                              color: #bda5d0;
+                                                                                                                font-size: 11px;
+                                                                                                                  letter-spacing: 1px;
+                                                                                                                  }
+
+                                                                                                                  @keyframes float {
+                                                                                                                    0%, 100% { transform: translateY(0); }
+                                                                                                                      50% { transform: translateY(-12px); }
+                                                                                                                      }
+
+                                                                                                                      @keyframes twinkle {
+                                                                                                                        from { opacity: 0.5; }
+                                                                                                                          to { opacity: 1; }
+                                                                                                                          }
+                                                                                                
+                                                                                                                          .reveal {
+                                                                                                                            display: flex;
+                                                                                                                              flex-direction: column;
+                                                                                                                                align-items: center;
+                                                                                                                                  width: 100%;
+                                                                                                                                    animation: revealIn 1.2s ease both;
+                                                                                                                                    }
+
+                                                                                                                                    .bloom-flower {
+                                                                                                                                      width: min(75vw, 300px);
+                                                                                                                                        margin: 15px 0 5px;
+                                                                                                                                          overflow: visible;
+                                                                                                                                            filter: drop-shadow(0 0 22px #c99aff);
+                                                                                                                                            }
+
+                                                                                                                                            .petals {
+                                                                                                                                              transform-box: fill-box;
+                                                                                                                                                transform-origin: center;
+                                                                                                                                                  animation: bloom 4s cubic-bezier(.2,.8,.2,1) both;
+                                                                                                                                                  }
+
+                                                                                                                                                  .reveal-title {
+                                                                                                                                                    font-size: clamp(42px, 10vw, 58px);
+                                                                                                                                                      margin: 5px 0 12px;
+                                                                                                                                                      }
+
+                                                                                                                                                      .final-line {
+                                                                                                                                                        font-family: 'Cormorant Garamond', serif;
+                                                                                                                                                          font-size: 30px;
+                                                                                                                                                            font-weight: 500;
+                                                                                                                                                              color: #e8c5ff;
+                                                                                                                                                                text-shadow: 0 0 20px #c58bff;
+                                                                                                                                                                  margin: 12px 0 25px;
+                                                                                                                                                                  }
+
+                                                                                                                                                                  @keyframes bloom {
+                                                                                                                                                                    from {
+                                                                                                                                                                        transform: scale(.08) rotate(-35deg);
+                                                                                                                                                                            opacity: .2;
+                                                                                                                                                                              }
+                                                                                                                                                                                to {
+                                                                                                                                                                                    transform: scale(1) rotate(0deg);
+                                                                                                                                                                                        opacity: 1;
+                                                                                                                                                                                          }
+                                                                                                                                                                                          }
+
+                                                                                                                                                                                          @keyframes revealIn {
+                                                                                                                                                                                            from {
+                                                                                                                                                                                                opacity: 0;
+                                                                                                                                                                                                  }
+                                                                                                                                                                                                    to {
+                                                                                                                                                                                                        opacity: 1;
+                                                                                                                                                                                                          }
+                                                                                                                                                                                                          }
+                                                                                                                                                                                                          

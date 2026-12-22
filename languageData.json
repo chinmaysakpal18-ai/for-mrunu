@@ -1,0 +1,24 @@
+
+[
+  { "language": "English", "text": "I love you" },
+    { "language": "Hindi", "text": "मैं तुमसे प्यार करता हूँ" },
+      { "language": "Marathi", "text": "माझं तुझ्यावर प्रेम आहे" },
+        { "language": "French", "text": "Je t'aime" },
+          { "language": "Spanish", "text": "Te quiero" },
+            { "language": "Italian", "text": "Ti amo" },
+              { "language": "German", "text": "Ich liebe dich" },
+                { "language": "Japanese", "text": "愛してる" },
+                  { "language": "Korean", "text": "사랑해" },
+                    { "language": "Chinese", "text": "我爱你" },
+                      { "language": "Arabic", "text": "أحبك" },
+                        { "language": "Portuguese", "text": "Eu te amo" },
+                          { "language": "Russian", "text": "Я тебя люблю" },
+                            { "language": "Bengali", "text": "আমি তোমাকে ভালোবাসি" },
+                              { "language": "Tamil", "text": "நான் உன்னை காதலிக்கிறேன்" },
+                                { "language": "Telugu", "text": "నేను నిన్ను ప్రేమిస్తున్నాను" },
+                                  { "language": "Turkish", "text": "Seni seviyorum" },
+                                    { "language": "Greek", "text": "Σ' αγαπώ" },
+                                      { "language": "Dutch", "text": "Ik hou van jou" },
+                                        { "language": "Swahili", "text": "Nakupenda" }
+                                        ]
+                                        
